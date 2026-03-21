@@ -4,21 +4,9 @@
 💻 Desenvolvedor em formação com foco em backend, banco de dados e sistemas  
 🇧🇷 Brasil  
 
-Atualmente desenvolvendo projetos práticos com Java, Python e Web,  
-buscando criar soluções reais e evoluir como desenvolvedor.
+🚀 Focado em me tornar desenvolvedor backend e construir sistemas escaláveis  
 
----
-
-## 🌐 Onde me encontrar
-
-<p align="left">
-  <a href="https://github.com/GuilhermeMacedoMartins" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-GuilhermeMacedoMartins-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/guilherme-macedo-b19979366/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Guilherme%20Macedo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+🔗 [LinkedIn](https://www.linkedin.com/in/guilherme-macedo-b19979366/) • 💻 [GitHub](https://github.com/GuilhermeMacedoMartins)
 
 ---
 
@@ -49,6 +37,11 @@ Sistema que auxilia usuários em situações de desastres naturais:
 - HTML, CSS, JavaScript  
 - Banco de dados  
 
+🧠 O que eu desenvolvi:
+- Estruturação da lógica do sistema  
+- Integração de funcionalidades de alerta e rotas  
+- Organização dos dados e fluxo da aplicação  
+
 ---
 
 ### 🏥 Sistema de Gestão de Clínica (Hospital das Clínicas)
@@ -65,6 +58,12 @@ Sistema completo para gerenciamento de clínica:
 - Java  
 - Banco de dados relacional  
 - Modelagem de sistemas  
+
+🧠 O que eu desenvolvi:
+- Modelagem das entidades (Paciente, Médico, Consulta)  
+- Implementação da lógica de agendamento  
+- Controle de status das consultas  
+- Estruturação das regras de negócio  
 
 ---
 
@@ -113,6 +112,14 @@ Sistema completo para gerenciamento de clínica:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea)
+
+---
+
+## 📚 Atualmente estudando
+
+- APIs REST  
+- Estrutura de dados  
+- Boas práticas de backend  
 
 ---
 
