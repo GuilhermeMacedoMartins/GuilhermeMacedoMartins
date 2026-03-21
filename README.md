@@ -6,7 +6,10 @@
 
 🚀 Focado em me tornar desenvolvedor backend e construir sistemas escaláveis  
 
-🔗 [LinkedIn](https://www.linkedin.com/in/guilherme-macedo-b19979366/) • 💻 [GitHub](https://github.com/GuilhermeMacedoMartins)
+## 🌐 Conecte-se comigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-macedo-b19979366/)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuilhermeMacedoMartins)
 
 ---
 
