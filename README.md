@@ -1,8 +1,8 @@
 # Olá 👋, eu sou Guilherme Macedo
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (FIAP)  
-💻 Desenvolvedor em formação com foco em backend e sistemas  
-🇧🇷 Brasil
+💻 Desenvolvedor em formação com foco em backend, banco de dados e sistemas  
+🇧🇷 Brasil  
 
 Atualmente desenvolvendo projetos práticos com Java, Python e Web,  
 buscando criar soluções reais e evoluir como desenvolvedor.
@@ -12,59 +12,59 @@ buscando criar soluções reais e evoluir como desenvolvedor.
 ## 🌐 Onde me encontrar
 
 <p align="left">
-  <a href="SEU_GITHUB_AQUI">
-    <img src="https://img.shields.io/badge/GitHub-SEUUSUARIO-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/GuilhermeMacedoMartins" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-GuilhermeMacedoMartins-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="SEU_LINKEDIN_AQUI">
+  <a href="https://www.linkedin.com/in/guilherme-macedo-b19979366/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Guilherme%20Macedo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 🧠 O que estou fazendo
+## 🧠 O que estou estudando na FIAP
 
-- 🎓 Cursando ADS na FIAP  
-- 💡 Desenvolvendo projetos acadêmicos e práticos  
-- 🤖 Estudando chatbots e automação (Watson)  
-- 🗄️ Trabalhando com banco de dados relacionais  
-- 📚 Aprendendo lógica, estrutura de dados e boas práticas  
-- 📈 Em constante evolução em desenvolvimento backend e full stack  
+- ☁️ DevOps Tools e Cloud Computing  
+- 🧠 Arquiteturas Disruptivas (IoT, IOB e IA Generativa)  
+- 🗄️ Banco de Dados Relacionais e Não Relacionais  
+- ⚙️ Desenvolvimento avançado com Java e .NET  
+- 🧪 Qualidade de Software e Testes  
+- 📱 Desenvolvimento de Aplicações Mobile  
 
 ---
 
 ## 🚀 Projetos em destaque
 
 ### 🌍 SafeRoute  
-Sistema que auxilia usuários em situações de desastres naturais, oferecendo:
+Sistema que auxilia usuários em situações de desastres naturais:
 
 - Rotas seguras  
-- Informações sobre abrigos  
 - Alertas meteorológicos  
-- Integração com chatbot (Watson)  
+- Informações sobre abrigos  
+- Chatbot integrado (Watson)  
 
-💻 Tecnologias utilizadas:
+💻 Tecnologias:
 - Python  
-- HTML, CSS, JavaScript  
 - Java  
-- Banco de dados relacional  
+- HTML, CSS, JavaScript  
+- Banco de dados  
 
 ---
 
-### 🏥 Sistema de Gestão de Clínica (Hospital das Clínicas)  
-Sistema desenvolvido para gerenciamento de uma clínica/hospital, com foco em organização e atendimento:
+### 🏥 Sistema de Gestão de Clínica (Hospital das Clínicas)
 
-- Cadastro de pacientes  
-- Cadastro de médicos e especialidades  
+Sistema completo para gerenciamento de clínica:
+
+- Cadastro de pacientes e médicos  
+- Especialidades médicas  
 - Agendamento de consultas  
-- Controle de status das consultas (Agendada, Confirmada, Cancelada, Realizada)  
-- Estrutura baseada em boas práticas de desenvolvimento  
+- Controle de status (Agendada, Confirmada, Cancelada, Realizada)  
+- Organização de dados e regras de negócio  
 
-💻 Tecnologias utilizadas:
+💻 Tecnologias:
 - Java  
 - Banco de dados relacional  
-- Modelagem de dados  
-- Conceitos de backend  
+- Modelagem de sistemas  
 
 ---
 
@@ -75,15 +75,38 @@ Sistema desenvolvido para gerenciamento de uma clínica/hospital, com foco em or
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
+
+---
 
 ### 🌐 Desenvolvimento Web
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+---
+
 ### 🗄️ Banco de Dados
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
+
+---
+
+### ⚙️ Backend & Frameworks
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+
+---
+
+### ☁️ Cloud & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![DevOps](https://img.shields.io/badge/DevOps-0A0A0A?style=for-the-badge&logo=azuredevops)
+
+---
 
 ### 🛠️ Ferramentas
 
@@ -96,8 +119,8 @@ Sistema desenvolvido para gerenciamento de uma clínica/hospital, com foco em or
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GuilhermeMacedoMartins&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeMacedoMartins&layout=compact&theme=tokyonight" />
 </p>
 
 ---
